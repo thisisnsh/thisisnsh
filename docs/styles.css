@@ -180,10 +180,6 @@ section h2 {
   letter-spacing: -0.085em;
 }
 
-.hero h1 span {
-  display: block;
-}
-
 .tagline,
 .eyebrow,
 .swipe {
@@ -243,8 +239,17 @@ section h2 {
   text-wrap: pretty;
 }
 
-.intro .body-copy {
+.hero .body-copy {
   max-width: 38rem;
+}
+
+.body-copy a {
+  color: var(--ink);
+  text-underline-offset: 0.15em;
+}
+
+.body-copy a:hover {
+  text-decoration: none;
 }
 
 .collection-inner {
@@ -575,6 +580,14 @@ a:focus-visible {
     font-size: clamp(4.6rem, 24vw, 7.6rem);
   }
 
+  .tagline {
+    line-height: 1.5;
+  }
+
+  .tagline span {
+    display: block;
+  }
+
   .story-inner h2 {
     font-size: clamp(2.7rem, 14vw, 5.3rem);
   }
@@ -602,6 +615,7 @@ a:focus-visible {
     scroll-snap-stop: normal;
   }
 
+  .hero { min-height: 100svh; padding-block: 1rem 3rem; }
   .hero h1 { font-size: clamp(3.8rem, 18vh, 7rem); }
   .story-inner h2 { font-size: clamp(2.7rem, 14vh, 5rem); }
   .collection { min-height: max(100svh, 38rem); }
