@@ -1,4 +1,4 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
@@ -6,15 +6,41 @@
   <title>NSH Studios | Coming Soon</title>
   <meta name="description" content="NSH Studios is coming soon. Follow along for upcoming short-form series and originals.">
   <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="../styles.css">
 </head>
-<body>
+<body class="studios-page">
+  <header>
+    <div class="logo">
+      <div class="logo-icon"></div>
+      <span class="logo-text">NSH Studios</span>
+      <span class="logo-subtitle">/ production house</span>
+    </div>
+    <nav class="nav-links" aria-label="Primary">
+      <a href="/" class="nav-link">Me</a>
+      <a href="https://nshstudios.com" class="nav-link is-active" aria-current="page">Studios</a>
+    </nav>
+  </header>
+
   <main>
-    <h1>NSH Studios</h1>
-    <p>Alive from a dream.</p>
-    <p>Three short series are on the way: one that listens more closely to the things you use daily, one that follows a group of friends who are anything but unknown, and one that drifts through a romance that never really dies.</p>
-    <p>Follow <a href="https://instagram.com/nshstudios">@nshstudios</a> on Instagram for first looks, updates, and the moment it all goes live.</p>
+    <div class="beige-bg"></div>
+    <div class="content-wrapper studio-layout">
+      <div class="studio-spacer" aria-hidden="true"></div>
+      <section class="right-section studio-section">
+        <h1 class="greeting">NSH Studios</h1>
+        <p class="tagline">Alive from a dream.</p>
+        <div class="bio">
+          <p>Three short series are on the way: one that listens more closely to the things you use daily, one that follows a group of friends who are anything but unknown, and one that drifts through a romance that never really dies.</p>
+          <p>Follow <a href="https://instagram.com/nshstudios" target="_blank">@nshstudios</a> on Instagram for first looks, updates, and the moment it all goes live.</p>
+        </div>
+      </section>
+    </div>
   </main>
-  <footer><p>&copy; 1926-2026 by <a href="/">Nishant Singh Hada</a></p></footer>
+
+  <footer>&copy; 1926-2026 by Nishant Singh Hada</footer>
+
+  <script src="../script.js"></script>
 </body>
 </html>
