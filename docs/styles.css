@@ -249,6 +249,17 @@ h1.item-title {
   min-height: 2.75rem;
 }
 
+/* Drawn, because phones show the arrow characters as emoji. */
+.arrow {
+  flex: none;
+  width: 0.7em;
+  height: 0.7em;
+}
+
+.arrow-down {
+  transform: rotate(135deg);
+}
+
 a:focus-visible {
   outline: 3px solid var(--ink);
   outline-offset: 0.2rem;
